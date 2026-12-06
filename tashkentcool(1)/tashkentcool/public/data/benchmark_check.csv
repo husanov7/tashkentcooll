@@ -1,0 +1,5 @@
+site,expected,n,LST_median,vs_city_median,hotspot_share
+Tashkent Airport apron,hot,7,54.4,7.87,0.86
+Botanical Garden,cool,8,37.93,-8.61,0.12
+Alisher Navoi National Park,cool,9,41.39,-5.14,0.0
+Ecopark,cool,8,42.01,-4.53,0.0
